@@ -18,6 +18,7 @@ tells you when it’s done, and ejects the card. Built for event photographers w
 - **RAW for Canon, Nikon, Sony, Fujifilm, Panasonic and Leica**, plus optional JPEG/HEIF and video.
 - **Pause and resume** with <kbd>⌃⌥⌘S</kbd> from any app.
 - **New event in one step:** Settings → Restore Defaults asks for the event’s folder and resets the rest.
+- **Works offline.** No internet connection, no account, no data sent anywhere. It only reads your cards and writes to the folder you choose.
 
 ## Install
 
@@ -31,6 +32,10 @@ tells you when it’s done, and ejects the card. Built for event photographers w
 
 **CardFerry Guide.pdf** (in the DMG, in the app’s menu, and attached to each release) walks through the install
 and explains every setting.
+
+## Disclaimer
+
+CardFerry is a free hobby project, provided “as is”, without warranty of any kind, express or implied. You use it entirely at your own risk and are solely responsible for every action taken with it and for your files and settings. To the fullest extent permitted by applicable law, the authors accept no liability for any loss, deletion, corruption or modification of data, or for any other damage arising from its use. Keep a backup and check your photos before formatting a card.
 
 ## About this repository
 
